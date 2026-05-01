@@ -1,0 +1,27 @@
+{
+    "primary_user": "example",
+    "accounts": [
+        {
+            "username": "example",
+            "algorithm": "pbkdf2_sha256",
+            "iterations": 260000,
+            "salt": "fc40015711549667eb61164b07565e44",
+            "password_hash": "5c8db8395ea49f1eb42c26c54640429c757d48baad08ba87b0e2cb495b36252b",
+            "password_cipher": "eb190f6b7154bd97cf83",
+            "cipher_salt": "9254ad27f937790c976898d9e3741c92",
+            "description_cipher": "db3183fc9d5b7c0136723e21887600",
+            "description_salt": "c9b1ad68da98e5979226bf315c12bd33"
+        },
+        {
+            "username": "example1",
+            "algorithm": "pbkdf2_sha256",
+            "iterations": 260000,
+            "salt": "0acbc33a40b6a4ed9933d49ba32fc438",
+            "password_hash": "5709636b5292d5adb17a49c77eb21507347f62bce1fbfbcbcb2ca55385d3d8e1",
+            "password_cipher": "b9313e04e69ac03a0b3e",
+            "cipher_salt": "82f429292b73e0a393ccf31d24cc03b2",
+            "description_cipher": "8d3708fdf0c55ec3447a3f78",
+            "description_salt": "857dc930ffb1120cd5a73411ce677e66"
+        }
+    ]
+}
